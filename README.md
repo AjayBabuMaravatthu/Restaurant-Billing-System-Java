@@ -17,7 +17,7 @@ Loops and conditionals	Main menu loop and `switch` in `RestaurantBillingSystem`
 Exception handling	`InvalidItemException`, `InvalidQuantityException`
 Project Structure
 ```
-RestaurantBillingSystem/
+Restaurant-Billing-System-Java/
 ├── RestaurantBillingSystem.java   # main class (menu loop, user input)
 ├── MenuItem.java                  # abstract base class for dishes
 ├── Starter.java
@@ -29,7 +29,9 @@ RestaurantBillingSystem/
 ├── OrderLine.java                 # item + quantity
 ├── Bill.java                      # calculates and prints the bill
 ├── InvalidItemException.java
-└── InvalidQuantityException.java
+├── InvalidQuantityException.java
+├── .gitignore
+└── README.md
 ```
 How to Run
 Requires JDK 8 or later (tested on JDK 21).
@@ -61,8 +63,8 @@ GRAND TOTAL (Rs.)                              394.80
 Team
 Batch 2, Branch CAD-03
 Team Member	Roll No.
-TM1 (name)	2025DADBT10157
-TM2 (name)	2025DADBT10158
-TM3 (name)	2025DADBT10159
-TM4 (name)	2025DADBT10160
-TM5 (name)	2025DADBT10162
+TM1 (M.AJAY BABU)	2025DADBT10157
+TM2 (M.NAGA SAI)	2025DADBT10158
+TM3 (M. MADHU LATHA)	2025DADBT10159
+TM4 (M. DEVA VENKATA MANI CHARAN)	2025DADBT10160
+TM5 (M. PRASHANT)	2025DADBT10162
